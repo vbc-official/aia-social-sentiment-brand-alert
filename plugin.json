@@ -1,0 +1,17 @@
+{
+  "name": "aia-social-sentiment-brand-alert",
+  "displayName": "Theo dõi sắc thái dư luận mạng xã hội và cảnh báo nhắc tên thương hiệu",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aia-social-sentiment-brand-alert",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Theo dõi sắc thái dư luận mạng xã hội và cảnh báo nhắc tên thương hiệu - Xây dựng hệ thống Social Listening gọn nhẹ tự động gom bình luận | AI Skill AI Agent & BI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill aia-social-sentiment-brand-alert cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho aia-social-sentiment-brand-alert"
+  ]
+}
